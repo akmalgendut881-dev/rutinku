@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id" data-tema="terang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RutinKu</title>
+  <meta name="description" content="Jadwal rutin yang mengingatkan kapan harus bersiap dan berangkat.">
+  <meta name="theme-color" content="#F3F8F6">
+  <link rel="icon" href="aset/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/gaya.css">
+</head>
+<body>
+  <div id="app" class="aplikasi"></div>
+  <div id="pesan" class="pesan" role="status" aria-live="polite"></div>
+  <noscript>RutinKu membutuhkan JavaScript. Aktifkan JavaScript lalu muat ulang halaman ini.</noscript>
+
+  <!-- Dasar: waktu, penyimpanan, komponen -->
+  <script src="js/ikon.js"></script>
+  <script src="js/waktu.js"></script>
+  <script src="js/penyimpanan.js"></script>
+  <script src="js/komponen.js"></script>
+  <!-- Satu berkas per fitur -->
+  <script src="js/layar/akun.js"></script>
+  <script src="js/layar/beranda.js"></script>
+  <script src="js/layar/tambah-jadwal.js"></script>
+  <script src="js/layar/jadwal.js"></script>
+  <script src="js/layar/tindak-lanjut.js"></script>
+  <script src="js/layar/pengaturan.js"></script>
+  <!-- Pengingat dan perpindahan layar -->
+  <script src="js/pengingat.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
