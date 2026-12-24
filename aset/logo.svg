@@ -1,9 +1,12 @@
-<!-- Logo sementara. Timpa berkas ini dengan ekspor SVG logo RutinKu dari Figma. -->
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E5446"/><stop offset="1" stop-color="#22937A"/></linearGradient></defs>
-  <rect width="64" height="64" rx="20" fill="url(#g)"/>
-  <g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="15" y="18" width="34" height="31" rx="8"/>
-    <path d="M24 13v8M40 13v8M25 35l5 5 9-10"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Logo RutinKu">
+  <defs>
+    <linearGradient id="fL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4FBF8"/><stop offset="1" stop-color="#C4EBDB"/></linearGradient>
+    <linearGradient id="fA" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="380" y2="0"><stop offset="0" stop-color="#0F5B4A"/><stop offset=".45" stop-color="#1F8A70"/><stop offset="1" stop-color="#41C39D"/></linearGradient>
+    <linearGradient id="fB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#135E4F"/><stop offset="1" stop-color="#08312A"/></linearGradient>
+    <linearGradient id="fK" gradientUnits="userSpaceOnUse" x1="282" y1="262" x2="318" y2="320"><stop offset="0" stop-color="#C2741F"/><stop offset="1" stop-color="#F0A44B"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="160" fill="url(#fL)"/>
+  <path d="M262 240 336 356" stroke="url(#fK)" stroke-width="88" stroke-linecap="round"/>
+  <path d="M180 112H296a84 84 0 0 1 0 168H180Z" fill="url(#fA)"/>
+  <rect x="136" y="112" width="88" height="288" rx="44" fill="url(#fB)"/>
 </svg>
